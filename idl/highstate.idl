@@ -1,0 +1,22 @@
+module unitree_go {
+
+module msg {
+
+module dds_ {
+
+
+struct Highstate {
+double position[3];    //四元数数据
+
+double velocity[3];     //角速度信息（0 -> x ,0 -> y ,0 -> z）
+
+
+
+};
+
+
+};  // module dds_
+
+};  // module msg
+
+};  // module unitree_go

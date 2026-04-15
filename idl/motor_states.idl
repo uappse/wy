@@ -1,0 +1,23 @@
+#ifndef __unitree_go__msg__motor_states__idl__
+#define __unitree_go__msg__motor_states__idl__
+#include "motor_state.idl"
+
+module unitree_go {
+
+module msg {
+
+module dds_ {
+
+
+struct MotorStates_ {
+        MotorState_  motor_states[20];
+};
+
+};  // module dds_
+
+};  // module msg
+
+};  // module unitree_go
+
+
+#endif 

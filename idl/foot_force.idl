@@ -1,0 +1,9 @@
+module unitree_go {
+  module msg {
+    module dds_ {
+      struct FootForce_ {
+        float force[4];   // 0=FL, 1=FR, 2=RL, 3=RR  
+      };
+    };
+  };
+};
