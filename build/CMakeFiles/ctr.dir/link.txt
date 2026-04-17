@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/ctr.dir/src/ctr.cpp.o -o ctr   -L/home/wy/mujoco-3.3.7/lib  -L/home/wy/sim_go2/lib  -Wl,-rpath,/home/wy/mujoco-3.3.7/lib:/home/wy/sim_go2/lib:/home/wy/sim_go2/build:/usr/local/lib libmotor_types.so /usr/local/lib/libddscxx.so.0.10.2 /usr/local/lib/libddsc.so.0.10.2 -lUnitreeMotorSDK_Linux64 

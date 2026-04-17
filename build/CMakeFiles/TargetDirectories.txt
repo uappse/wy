@@ -1,0 +1,11 @@
+/home/wy/sim_go2/build/CMakeFiles/motor_types.dir
+/home/wy/sim_go2/build/CMakeFiles/motor_pub.dir
+/home/wy/sim_go2/build/CMakeFiles/motor_txt.dir
+/home/wy/sim_go2/build/CMakeFiles/motor_sub.dir
+/home/wy/sim_go2/build/CMakeFiles/stand.dir
+/home/wy/sim_go2/build/CMakeFiles/tort.dir
+/home/wy/sim_go2/build/CMakeFiles/ctr.dir
+/home/wy/sim_go2/build/CMakeFiles/motor_test.dir
+/home/wy/sim_go2/build/CMakeFiles/sim.dir
+/home/wy/sim_go2/build/CMakeFiles/edit_cache.dir
+/home/wy/sim_go2/build/CMakeFiles/rebuild_cache.dir
