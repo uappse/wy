@@ -54,6 +54,5 @@ propvec &get_type_props<::unitree_go::msg::dds_::MotorCmd_>() {
 } //namespace cdr
 } //namespace core
 } //namespace cyclonedds
-} //namespace eclipse
-} //namespace org
-
+} 
+} 
